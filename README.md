@@ -28,8 +28,8 @@ These instructions will get you a copy of the project up and running on your loc
 1.  **Clone the repository:**
 
     ```bash
-    git clone [https://github.com/your-username/pong-plus-plus.git](https://github.com/your-username/pong-plus-plus.git)
-    cd pong-plus-plus
+    git clone [https://github.com/255cloudy/PongXs.git](https://github.com/255cloudy/PongXs.git)
+    cd PongXS
     ```
 
 2.  **Install dependencies:**
@@ -39,8 +39,6 @@ These instructions will get you a copy of the project up and running on your loc
 
 #### Running the Game (Local Play)
 
-To quickly test the game logic and angled paddles against an AI opponent:
-
 ```bash
-npm run start:local
+npm run dev
 ```
